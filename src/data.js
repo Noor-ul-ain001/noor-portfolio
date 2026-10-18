@@ -97,6 +97,17 @@ const projectData = [
     code: "https://github.com/Noor-ul-ain001/refine-aesthetics-website",
   },
   {
+    title: "Iris Axis",
+    subtitle: "Remote CCTV Monitoring",
+    category: "UI / Frontend",
+    description:
+      "A site for a U.S. remote CCTV monitoring service: a WebGL radar point-cloud hero that sweeps and tilts as you scroll, a live camera wall with detection boxes, plans and pricing, an escalation walkthrough, and an on-page assistant that captures leads.",
+    tags: ["React", "Three.js", "GSAP", "Lenis"],
+    image: "/img/iris-axis.webp",
+    live: "https://iris-axis.vercel.app",
+    code: "https://github.com/Noor-ul-ain001/iris-axis",
+  },
+  {
     title: "The Buzz Crew",
     subtitle: "Agency Portfolio",
     category: "UI / Frontend",
