@@ -20,6 +20,28 @@ const tints = ["#141a12", "#0f1114", "#1a1410", "#140f12", "#11121a", "#0d1416",
 
 const projectData = [
   {
+    title: "Iris Axis",
+    subtitle: "Remote CCTV Monitoring",
+    category: "Client Projects",
+    description:
+      "A site for a U.S. remote CCTV monitoring service: a WebGL radar point-cloud hero that sweeps and tilts as you scroll, a live camera wall with detection boxes, plans and pricing, an escalation walkthrough, and an on-page assistant that captures leads.",
+    tags: ["React", "Three.js", "GSAP", "Lenis"],
+    image: "/img/iris-axis.webp",
+    live: "https://iris-axis.vercel.app",
+    code: "https://github.com/Noor-ul-ain001/iris-axis",
+  },
+  {
+    title: "PromptToInvoice",
+    subtitle: "AI Invoicing for Freelancers",
+    category: "Client Projects",
+    description:
+      "Paste a message, an email or a few notes and get an invoice: Gemini pulls out the client, line items and totals, you check the draft and send a branded PDF, with tax, USD/EUR, payment reminders and a dashboard to track what's paid.",
+    tags: ["Next.js", "Express", "MongoDB", "Gemini API"],
+    image: "/img/prompttoinvoice.webp",
+    live: "https://prompttoinvoice-snowy.vercel.app",
+    code: "https://github.com/Noor-ul-ain001/PromptToInvoice",
+  },
+  {
     title: "Kilo Strength Club",
     subtitle: "Barbell Gym Website",
     category: "UI / Frontend",
@@ -97,15 +119,15 @@ const projectData = [
     code: "https://github.com/Noor-ul-ain001/refine-aesthetics-website",
   },
   {
-    title: "Iris Axis",
-    subtitle: "Remote CCTV Monitoring",
+    title: "Frontier Boring & Drilling",
+    subtitle: "Borewell Drilling Company",
     category: "UI / Frontend",
     description:
-      "A site for a U.S. remote CCTV monitoring service: a WebGL radar point-cloud hero that sweeps and tilts as you scroll, a live camera wall with detection boxes, plans and pricing, an escalation walkthrough, and an on-page assistant that captures leads.",
-    tags: ["React", "Three.js", "GSAP", "Lenis"],
-    image: "/img/iris-axis.webp",
-    live: "https://iris-axis.vercel.app",
-    code: "https://github.com/Noor-ul-ain001/iris-axis",
+      "A multi-page site for a borewell drilling company: a photo slideshow hero with a depth gauge, an animated soil cross-section of the drilling process, rigs, gallery and FAQs, a cost estimator by bore depth, and a site-survey booking form.",
+    tags: ["React", "React Router", "Vite"],
+    image: "/img/deepwell.webp",
+    live: "https://deepwell-borewell.vercel.app",
+    code: "https://github.com/Noor-ul-ain001/deepwell-borewell",
   },
   {
     title: "The Buzz Crew",
