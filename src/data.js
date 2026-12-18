@@ -42,6 +42,29 @@ const projectData = [
     code: "https://github.com/Noor-ul-ain001/PromptToInvoice",
   },
   {
+    title: "Frontier Boring & Drilling",
+    subtitle: "Borewell Drilling Company",
+    category: "Client Projects",
+    description:
+      "A multi-page site for a borewell drilling company: a scroll-scrubbed drone-video hero with a 3,000 ft depth gauge and rising water, a pinned video walkthrough of the boring process, GSAP-animated inner pages, a cost estimator by bore depth, and a site-survey form that sends the request straight to WhatsApp.",
+    tags: ["React", "React Router", "GSAP", "Vite"],
+    image: "/img/deepwell.webp",
+    live: "https://deepwell-borewell.vercel.app",
+    code: "https://github.com/Noor-ul-ain001/deepwell-borewell",
+  },
+  {
+    title: "Buzz Crew ERP",
+    subtitle: "AI-Powered Agency Operations",
+    category: "Client Projects",
+    description:
+      "A full-stack ERP for a digital agency with separate COO, HR and employee workspaces: tasks, leads, attendance, leave, reports, team chat, invoices and payroll. Buzz AI, a Claude agent with role-checked tools over live company data, answers questions, writes daily management reports and files suggestions for a manager to approve.",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Claude API"],
+    image: "/img/buzz-crew-erp.webp",
+    video: "/video/buzz-crew-erp.mp4",
+    live: "https://my-app-beige-rho-20.vercel.app",
+    code: "https://github.com/Noor-ul-ain001/buzz-crew-dashboards",
+  },
+  {
     title: "Kilo Strength Club",
     subtitle: "Barbell Gym Website",
     category: "UI / Frontend",
@@ -117,17 +140,6 @@ const projectData = [
     image: "/img/refine-aesthetics.webp",
     live: "https://refine-aesthetics-website.vercel.app",
     code: "https://github.com/Noor-ul-ain001/refine-aesthetics-website",
-  },
-  {
-    title: "Frontier Boring & Drilling",
-    subtitle: "Borewell Drilling Company",
-    category: "UI / Frontend",
-    description:
-      "A multi-page site for a borewell drilling company: a photo slideshow hero with a depth gauge, an animated soil cross-section of the drilling process, rigs, gallery and FAQs, a cost estimator by bore depth, and a site-survey booking form.",
-    tags: ["React", "React Router", "Vite"],
-    image: "/img/deepwell.webp",
-    live: "https://deepwell-borewell.vercel.app",
-    code: "https://github.com/Noor-ul-ain001/deepwell-borewell",
   },
   {
     title: "The Buzz Crew",

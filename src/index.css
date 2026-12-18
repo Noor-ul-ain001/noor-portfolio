@@ -1286,7 +1286,8 @@ ol {
 .slide__screen {
   display: block;
 }
-.slide__media img {
+.slide__media img,
+.slide__media video {
   width: 100%;
   height: auto;
   max-height: 58svh;
@@ -1294,7 +1295,8 @@ ol {
   transform: scale(1.06);
   transition: transform 1.6s var(--ease-out);
 }
-.slide.is-active .slide__media img {
+.slide.is-active .slide__media img,
+.slide.is-active .slide__media video {
   transform: none;
 }
 .slide__num {
@@ -2112,7 +2114,8 @@ a.cert:hover .cert__title {
   .slide__media {
     grid-row: 2;
   }
-  .slide__media img {
+  .slide__media img,
+  .slide__media video {
     max-height: 34svh;
   }
   .slide__text {
@@ -2498,7 +2501,8 @@ a.cert:hover .cert__title {
   .slide__bar b {
     display: none;
   }
-  .slide__media img {
+  .slide__media img,
+  .slide__media video {
     max-height: 22svh;
   }
   .slide__text {
@@ -2697,7 +2701,8 @@ a.cert:hover .cert__title {
 
 /* Short screens (e.g. 473px tall): keep pinned stages inside the viewport */
 @media (max-width: 380px) and (max-height: 520px) {
-  .slide__media img {
+  .slide__media img,
+  .slide__media video {
     max-height: 19svh;
   }
   .slide__title {

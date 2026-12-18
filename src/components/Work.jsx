@@ -6,6 +6,21 @@ const ALL = "All";
 const CATEGORIES = [ALL, ...new Set(PROJECTS.map((p) => p.category))];
 const countOf = (c) => (c === ALL ? PROJECTS.length : PROJECTS.filter((p) => p.category === c).length);
 
+/* A muted demo loop that only loads and plays while its slide is on screen. */
+function SlideVideo({ src, poster, active, label }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const v = ref.current;
+    if (!v) return;
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (active && !still) v.play().catch(() => {});
+    else v.pause();
+  }, [active]);
+  return (
+    <video ref={ref} src={src} poster={poster} muted loop playsInline preload="none" aria-label={label} />
+  );
+}
+
 /* One viewport of scroll per case study; the stage stays pinned while slides swap. */
 export default function Work() {
   const root = useRef(null);
@@ -93,7 +108,11 @@ export default function Work() {
                   <b className="label">Visit ↗</b>
                 </span>
                 <span className="slide__screen">
-                  <img src={p.image} alt={`${p.title}, ${p.subtitle}`} loading="lazy" />
+                  {p.video ? (
+                    <SlideVideo src={p.video} poster={p.image} active={i === active} label={`${p.title}, ${p.subtitle}`} />
+                  ) : (
+                    <img src={p.image} alt={`${p.title}, ${p.subtitle}`} loading="lazy" />
+                  )}
                 </span>
               </a>
 
